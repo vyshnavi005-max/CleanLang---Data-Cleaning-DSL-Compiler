@@ -1,0 +1,7 @@
+ProductID,ProductName,Category,Price,Stock,Comments
+101,Laptop,Electronics,1200,50,New model
+102,Mouse,Electronics,25,200,extra stock
+103,Keyboard,Electronics,75,150,
+104,Monitor,Electronics,,80,Damaged box
+105,Desk,Furniture,350,30,
+106,Chair,Furniture,150,0,out of stock
